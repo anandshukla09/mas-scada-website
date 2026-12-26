@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Products &amp; Software | MASGateway &amp; MASSCADA Downloads</title>
+  <meta name="description" content="Search and download MASGateway, MASSCADA installers, and the MASGateway user manual.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MAS <span>SCADA</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products &amp; Software</a>
+      <a href="index.html#compatibility">Compatibility</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Page Banner + Search Bar -->
+  <section class="hero compact-hero">
+    <h1>Products, Software &amp; Manuals</h1>
+    <p>Search by software name, protocol (IEC 61850, Modbus, IEC 104), or manual.</p>
+
+    <div class="search-box">
+      <input
+        type="search"
+        id="catalog-search"
+        placeholder="Search software or manual (e.g. MASGateway, MASSCADA, manual, 104)..."
+        aria-label="Search software and manuals"
+      >
+    </div>
+  </section>
+
+  <!-- Catalog Items -->
+  <section class="section">
+    <div class="cards" id="catalog-list">
+
+      <div
+        id="masgateway"
+        class="card catalog-item"
+        data-search="masgateway gateway software exe installer iec 61850 modbus 104 windows"
+      >
+        <span class="badge">Software</span>
+        <h3>MASGateway</h3>
+        <p>Industrial protocol gateway for IEC 61850, Modbus TCP/RTU, and IEC 60870-5-104 routing.</p>
+        <p class="meta"><strong>Windows:</strong> 10, 11, Server (64-bit)</p>
+        <a href="YOUR_MASGATEWAY_EXE_LINK" class="btn primary small" target="_blank" rel="noopener noreferrer">
+          Download MASGateway (.exe)
+        </a>
+      </div>
+
+      <div
+        id="masscada"
+        class="card catalog-item"
+        data-search="masscada scada software exe installer iec 61850 modbus 104 windows"
+      >
+        <span class="badge">Software</span>
+        <h3>MASSCADA</h3>
+        <p>Real-time SCADA monitoring client with responsive tag views and command support.</p>
+        <p class="meta"><strong>Windows:</strong> 10, 11 (64-bit)</p>
+        <a href="YOUR_MASSCADA_EXE_LINK" class="btn primary small" target="_blank" rel="noopener noreferrer">
+          Download MASSCADA (.exe)
+        </a>
+      </div>
+
+      <div
+        id="masgateway-manual"
+        class="card catalog-item"
+        data-search="masgateway manual pdf guide documentation setup iec 61850 modbus 104"
+      >
+        <span class="badge manual">Manual</span>
+        <h3>MASGateway User Manual</h3>
+        <p>Setup instructions, protocol mapping guide, network redundancy notes, and troubleshooting.</p>
+        <p class="meta"><strong>Format:</strong> PDF Document</p>
+        <a href="YOUR_MASGATEWAY_MANUAL_PDF_LINK" class="btn secondary-dark small" target="_blank" rel="noopener noreferrer">
+          Download Manual (PDF)
+        </a>
+      </div>
+
+    </div>
+    <p id="no-results" class="note hidden">No matching software or manual found.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>MAS SCADA</strong>
+        <p>MASGateway &amp; MASSCADA — IEC 61850, Modbus &amp; IEC 104</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>
+          Help &amp; Inquiries:
+          <a href="mailto:anandshukla9939@gmail.com?subject=MAS%20SCADA%20Support">
+            anandshukla9939@gmail.com
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 MAS SCADA. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Floating Help / WhatsApp Chat Box -->
+  <button id="chat-toggle" class="chat-btn" type="button">Help / Chat</button>
+  <div id="chat-box" class="chat-box hidden">
+    <div class="chat-header">
+      <span>MAS Support</span>
+      <button id="chat-close" type="button" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="chat-body">
+      <p>Hi! Have a question about MASGateway, MASSCADA, Modbus, IEC 61850, or IEC 104?</p>
+      <textarea id="chat-msg" placeholder="Type your message..."></textarea>
+      <button id="chat-send" class="btn primary small" type="button">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

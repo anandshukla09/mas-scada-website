@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MAS SCADA &amp; Gateway | MASGateway &amp; MASSCADA Software</title>
+  <meta name="description" content="Massive Automation System (MAS) software suite: MASGateway and MASSCADA supporting IEC 61850, Modbus, and IEC 60870-5-104 on Windows.">
+  <meta name="keywords" content="SCADA software, protocol gateway, MASGateway, MASSCADA, IEC 61850, Modbus, IEC 104">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MAS <span>SCADA</span></div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products &amp; Software</a>
+      <a href="#compatibility">Compatibility</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Industrial SCADA &amp; Protocol Gateway Suite</h1>
+    <p>Explore <strong>MASGateway</strong> and <strong>MASSCADA</strong> — built for substation telemetry, bidirectional command routing, and low-latency real-time monitoring.</p>
+    <a href="products.html" class="btn primary">Products &amp; Downloads</a>
+    <a href="#contact" class="btn secondary">Contact Us</a>
+  </section>
+
+  <!-- Software Overview -->
+  <section id="software" class="section">
+    <h2>Our Software</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>MASGateway</h3>
+        <p>Protocol gateway software that bridges field devices and control centers with fast polling and reliable command routing.</p>
+        <p class="meta"><strong>Protocols:</strong> IEC 61850, Modbus TCP/RTU, IEC 60870-5-104</p>
+        <p class="meta"><strong>Windows:</strong> Windows 10, Windows 11, Windows Server (64-bit)</p>
+        <p class="meta"><strong>Manual:</strong> Available on Products page</p>
+        <a href="products.html#masgateway" class="btn primary small">View &amp; Download</a>
+      </div>
+
+      <div class="card">
+        <h3>MASSCADA</h3>
+        <p>Desktop SCADA monitoring application with incremental UI updates for live signals, alarms, and operator visibility.</p>
+        <p class="meta"><strong>Protocols:</strong> IEC 61850, Modbus TCP, IEC 60870-5-104</p>
+        <p class="meta"><strong>Windows:</strong> Windows 10, Windows 11 (64-bit)</p>
+        <p class="meta"><strong>Manual:</strong> Coming soon</p>
+        <a href="products.html#masscada" class="btn primary small">View &amp; Download</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compatibility & Protocols Table -->
+  <section id="compatibility" class="section dark">
+    <h2>Windows Compatibility &amp; Supported Protocols</h2>
+    <div class="table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr>
+            <th>Software</th>
+            <th>Supported Protocols</th>
+            <th>Compatible Windows OS</th>
+            <th>Manual Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>MASGateway</strong></td>
+            <td>IEC 61850 (MMS), Modbus TCP / RTU, IEC 60870-5-104</td>
+            <td>Windows 10 (64-bit), Windows 11 (64-bit), Windows Server 2019/2022</td>
+            <td>Available (PDF)</td>
+          </tr>
+          <tr>
+            <td><strong>MASSCADA</strong></td>
+            <td>IEC 61850, Modbus TCP, IEC 60870-5-104</td>
+            <td>Windows 10 (64-bit), Windows 11 (64-bit)</td>
+            <td>Not yet released</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Contact Form (Direct Gmail Compose) -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="4" placeholder="Tell us about your MASGateway / MASSCADA requirement..." required></textarea>
+      <button type="submit" class="btn primary">Send via Gmail</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>MAS SCADA</strong>
+        <p>MASGateway &amp; MASSCADA — IEC 61850, Modbus &amp; IEC 104</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>
+          Help &amp; Inquiries:
+          <a href="mailto:anandshukla9939@gmail.com?subject=MAS%20SCADA%20Support">
+            anandshukla9939@gmail.com
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 MAS SCADA. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Floating Help / WhatsApp Chat Box -->
+  <button id="chat-toggle" class="chat-btn" type="button">Help / Chat</button>
+  <div id="chat-box" class="chat-box hidden">
+    <div class="chat-header">
+      <span>MAS Support</span>
+      <button id="chat-close" type="button" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="chat-body">
+      <p>Hi! Have a question about MASGateway, MASSCADA, Modbus, IEC 61850, or IEC 104?</p>
+      <textarea id="chat-msg" placeholder="Type your message..."></textarea>
+      <button id="chat-send" class="btn primary small" type="button">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
