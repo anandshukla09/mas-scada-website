@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anandshukla09.github.io/mas-scada-website/sitemap.xml
